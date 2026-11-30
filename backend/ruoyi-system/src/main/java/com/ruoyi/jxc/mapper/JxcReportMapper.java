@@ -33,4 +33,9 @@ public interface JxcReportMapper
      * 临期预警（批次维度：days 天内到期且仍有库存）
      */
     List<Map<String, Object>> selectNearExpiry(@Param("days") Integer days);
+
+    /**
+     * 统计今天已生成的指定前缀公告数（定时任务防重复生成）
+     */
+    int countTodayNoticeByTitlePrefix(@Param("prefix") String prefix);
 }

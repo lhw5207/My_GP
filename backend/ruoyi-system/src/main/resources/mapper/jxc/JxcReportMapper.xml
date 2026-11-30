@@ -94,4 +94,11 @@ PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         ORDER BY s.expiry_date ASC
     </select>
 
+    <!-- 统计今天已生成的指定前缀公告数（定时任务防重复生成） -->
+    <select id="countTodayNoticeByTitlePrefix" resultType="java.lang.Integer">
+        SELECT COUNT(*) FROM sys_notice
+        WHERE notice_title LIKE CONCAT(#{prefix}, '%')
+          AND create_time &gt;= CURDATE()
+    </select>
+
 </mapper>
