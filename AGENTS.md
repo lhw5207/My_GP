@@ -45,6 +45,7 @@ cd D:\Graduation_project\RuoYi-Vue3 && npm run dev     # 端口 80，代理到 8
 ```
 
 **停止**：前端 Ctrl+C；后端按 8080 的 PID `taskkill /PID <pid> /F`；Redis 关窗口。
+**一键启动**（VS Code 内）：`Ctrl+Shift+B` → 「JXC: 一键启动三件套」自动按序拉起三件套（`Ctrl+Shift+P` → 运行任务 里还有「JXC: 停止前后端(8080/80)」清理任务）；定义见 `.vscode/tasks.json`（IDE 配置，不入 Git）。
 
 ## 5. 构建
 
