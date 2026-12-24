@@ -1,0 +1,39 @@
+# ===== 构建产物 =====
+target/
+dist/
+*.class
+*.jar
+!backend/**/src/main/**/*.jar
+
+# ===== 依赖 =====
+node_modules/
+.npm/
+
+# ===== 日志与运行时 =====
+logs/
+*.log
+*.pid
+
+# ===== 本地配置与密钥（切勿提交）=====
+.env
+.env.local
+.env.*.local
+application-druid-local.yml
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ===== 数据、备份与上传文件 =====
+backup/
+uploadPath/
+docker/mysql/init/*.sql
+*.rdb
+*.aof
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
